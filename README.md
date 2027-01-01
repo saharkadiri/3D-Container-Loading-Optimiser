@@ -6,6 +6,8 @@ How many parcels can you fit in a truck without crushing the fragile ones? This 
 
 ![Genetic algorithm packing](results/ga_packing.png)
 
+**[Open the interactive 3D view](https://saharkadiri.github.io/3D-Container-Loading-Optimiser/results/ga_packing.html)**
+
 ## Results
 
 | Algorithm | Boxes packed | Volume used | Stability | Score | Runtime |
@@ -41,7 +43,7 @@ jupyter notebook 3D_Bin_Packing_AI_Project.ipynb
 
 The full run takes about 6 minutes. On Windows, use Google Colab or WSL, because the genetic algorithm uses multiprocessing, which can hang in Windows notebooks. In Colab, upload `dataset.csv` next to the notebook.
 
-For the interactive 3D views, download the `.html` files in `results/` and open them in a browser.
+Interactive 3D views: [genetic algorithm](https://saharkadiri.github.io/3D-Container-Loading-Optimiser/results/ga_packing.html), [simulated annealing](https://saharkadiri.github.io/3D-Container-Loading-Optimiser/results/sa_packing.html) and [greedy](https://saharkadiri.github.io/3D-Container-Loading-Optimiser/results/greedy_packing.html).
 
 ## Repository
 
