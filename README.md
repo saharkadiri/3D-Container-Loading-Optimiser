@@ -55,7 +55,7 @@ results/                          charts and 3D views
 
 - These are the results of one run on one dataset. The genetic algorithm stops on a time limit, so its result can change slightly between runs and computers.
 - The algorithms do not use the same computing time.
-- Part of the dataset was generated from typical package sizes, and there is no truck weight limit.
+- The dataset is small (109 boxes from seven delivery companies), and there is no truck weight limit.
 
 ## Context
 
